@@ -131,6 +131,7 @@ html[lang=en] .rows .dot{margin-top:8px}
 .episodes iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:var(--ink)}
 .episode{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 16px;margin-top:14px}
 .number{font:500 34px/1.1 var(--display);color:var(--cobalt)}
+.episode div:only-child{grid-column:1/-1}
 .episode h3{font-size:19px}
 .series+.series{padding-top:0}
 .series .prose{margin-top:8px;color:var(--soft)}

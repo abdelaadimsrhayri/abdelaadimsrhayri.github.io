@@ -213,20 +213,21 @@ class Site:
             small = "" if any(e[4] for e in s["episodes"]) else " small"
             cards = ""
             for n, (vid, length, date, title, text) in enumerate(s["episodes"], 1):
+                number = f'<span class="number">{n}</span>' if s.get("numbered", True) else ""
                 cards += (
                     f'<li><a class="video" href="https://www.youtube.com/watch?v={vid}" data-id="{vid}" '
                     f'aria-label="{self.ui("play")}: {self.t(title)}">'
                     f'<img src="https://i.ytimg.com/vi/{vid}/{s["thumbnail"]}.jpg" width="640" height="360" loading="lazy" alt="">'
                     f'<span class="length" dir="ltr">{length}</span></a>'
-                    f'<div class="episode"><span class="number">{n}</span><div>{self.title(title)}'
+                    f'<div class="episode">{number}<div>{self.title(title)}'
                     + (f"<p>{self.t(text)}</p>" if text else "")
                     + (f'<p class="meta">{self.t(date)}</p>' if date else "")
                     + "</div></div></li>"
                 )
-            url, label = s["link"]
+            more = f'<p><a class="more" href="{s["link"][0]}">{self.t(s["link"][1])}</a></p>' if s["link"] else ""
             out += (
                 f'<section class="band series"><h2>{self.t(s["name"])}</h2><p class="prose">{self.t(s["intro"])}</p>'
-                f'<ol class="episodes{small}">{cards}</ol><p><a class="more" href="{url}">{self.t(label)}</a></p></section>'
+                f'<ol class="episodes{small}">{cards}</ol>{more}</section>'
             )
         return out
 

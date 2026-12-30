@@ -457,9 +457,10 @@ MEMBERSHIPS = [
 # To add an episode, copy a line inside "episodes":
 #   (YouTube id, length, date, title, summary)
 # The id is the part after youtu.be/ in the video's link. The summary may be None.
+# "link" may be None. "numbered": False is for recordings that are not a series.
 VIDEOS_LEDE = (
-    "سلسلتان من الدروس المرئية: في تزكية النفس، وفي العقيدة.",
-    "Two series of recorded lessons, on purifying the soul and on creed. The videos are in Arabic.",
+    "سلسلتان من الدروس المرئية، في تزكية النفس وفي العقيدة، ومحاضرات ولقاءات أخرى.",
+    "Two series of recorded lessons, on purifying the soul and on creed, with other lectures and interviews. The videos are in Arabic.",
 )
 
 VIDEO_SERIES = [
@@ -512,6 +513,23 @@ VIDEO_SERIES = [
             ("p9JPljVU2XM", "42:49", None, ("البرهان الأخلاقي على وجود الله تعالى ووحدانيته", "The Moral Argument for God’s Existence and Oneness"), None),
             ("0XHjriUn89A", "1:02:25", None, ("العقيدة البانية وتعظيم قدر النبوة", "Reverence for Prophethood"), None),
             ("S0ZjnfPha-Y", "1:14:59", None, ("الإيمان بالغيب في زمان تغول المادة وتأليه العقل", "Belief in the Unseen in an Age of Materialism and Deified Reason"), None),
+        ],
+    },
+    {
+        "name": ("محاضرات ولقاءات", "Lectures and interviews"),
+        "intro": ("تسجيلات متفرقة، من الأحدث إلى الأقدم.", "Individual recordings, newest first."),
+        "link": None,
+        "thumbnail": "sddefault",
+        "numbered": False,
+        "episodes": [
+            ("8Zd5JxS8ZuY", "1:18:28", ("سبتمبر 2023", "September 2023"),
+             ("الكوارث الطبيعية وفق الرؤية الإسلامية: نظرات ووقفات", "Natural Disasters in the Islamic View: Reflections"),
+             ("لقاء ضمن «أيام الله» على قناة الجزيرة مباشر.",
+              "An interview for Ayyām Allāh (“Days of God”) on Al Jazeera Mubasher.")),
+            ("g1s1Xyl9QOE", "1:25:03", ("مارس 2021", "March 2021"),
+             ("مع النفس (2)", "With the Self (2)"),
+             ("محاضرة عن بُعد في معرفة النفس ومداخلها ومخارجها، وهي السابعة والأخيرة في سلسلة «ما لا يسع المسلم جهله» التي نظمها نادي كلية الشريعة بجامعة قطر.",
+              "An online lecture on knowing the self and what shapes it, the seventh and last in “What Every Muslim Should Know”, a series by several lecturers organised by the Sharia College Club at Qatar University.")),
         ],
     },
 ]
