@@ -206,6 +206,22 @@ LINKS = {
         "https://dakhaer.islamanar.com/quranic-rooting-of-the-doctrine-2-a-study-of-purposes-and-objectives-a-vision-in-renewing-and-developing-contemporary-lesson/",
     "في التأصيل القرآني للعقيدة (1): دراسة في دواعي الاشتغال ومسوغاته":
         "https://dakhaer.islamanar.com/in-the-quranic-rooting-of-the-faith/",
+    # Kitāb al-Umma, on the site of Qatar's Ministry of Awqaf
+    "علم الجمال: رؤية في التأسيس القرآني":
+        "https://www.islamweb.net/ar/library/content/1651/4435/",
+    # the journal's own site
+    "الكتاب المحكم المنتخب من عيون الحكم، لأحمد بن خلف الوراق":
+        "https://islamanar.com/%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D9%80%D9%85%D9%8F%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D9%85%D9%86-%D8%B9%D9%8A%D9%88%D9%86-%D8%A7%D9%84%D8%AD%D9%83%D9%85/",
+    # printed in the first issue as «اللائكيون وتطبيق الشريعة الإسلامية»
+    "العلمانية وتطبيق الشريعة الإسلامية: مسوغات الطرح وتنوع المقاربات":
+        "https://islamanar.com/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D9%83%D9%8A%D9%88%D9%86-%D9%88%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D8%B9%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9/",
+}
+
+# Pages that present a work without giving its text, written the same way.
+ABOUT_LINKS = {
+    # al-Rābiṭa al-Muḥammadiyya lil-ʿUlamāʾ, Morocco
+    "الحكم بالعدل والإنصاف الرافع للخلاف في ما وقع بين بعض فقهاء سجلماسة من الخلاف":
+        "https://www.arrabita.ma/blog/%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%AD%D9%83%D9%85-%D8%A8%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D9%88%D8%A7%D9%84%D8%A5%D9%86%D8%B5%D8%A7%D9%81-%D8%A7%D9%84%D8%B1%D8%A7%D9%81%D8%B9-%D9%84%D9%84%D8%AE/",
 }
 
 # Works first published in English: the Arabic pages show the original title below.

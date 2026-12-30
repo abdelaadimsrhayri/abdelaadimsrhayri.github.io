@@ -35,6 +35,7 @@ UI = {
     "editions": ("نصوص قيد التحقيق والإعداد للنشر", "Critical editions in preparation"),
     "textbooks": ("مقررات مدرسية", "School textbooks"),
     "read": ("قراءة النص الكامل", "Read the full text"),
+    "about": ("تعريف بالكتاب", "About the book"),
     "filter": ("تصفية حسب المجال", "Filter by area"),
     "all": ("الكل", "All"),
     "posts": ("المسار المهني", "Appointments"),
@@ -91,9 +92,10 @@ class Site:
         for year, area, title, meta in items:
             y = f'<span class="year">{year}</span>' if dated else ""
             label = self.t(c.AREAS[area][0])
-            url = c.LINKS.get(title[0])
+            url = c.LINKS.get(title[0]) or c.ABOUT_LINKS.get(title[0])
+            text = self.ui("read" if title[0] in c.LINKS else "about")
             read = (
-                f'<a class="read" href="{escape(url)}" aria-label="{self.ui("read")}: {escape(self.t(title))}">{self.ui("read")}</a>'
+                f'<a class="read" href="{escape(url)}" aria-label="{text}: {escape(self.t(title))}">{text}</a>'
                 if url else ""
             )
             first = "" if rows else ' class="first"'
@@ -291,7 +293,7 @@ class Site:
 
 def main():
     known = {w[2][0] for w in c.BOOKS + c.PAPERS + c.FORTHCOMING + c.EDITIONS}
-    for title in [*c.LINKS, *c.ENGLISH_ORIGINALS]:
+    for title in [*c.LINKS, *c.ABOUT_LINKS, *c.ENGLISH_ORIGINALS]:
         if title not in known:
             raise SystemExit(f"No publication has this exact title: {title}")
     for i in (0, 1):
