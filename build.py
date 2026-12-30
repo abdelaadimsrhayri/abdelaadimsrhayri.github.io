@@ -35,12 +35,12 @@ UI = {
     "editions": ("نصوص قيد التحقيق والإعداد للنشر", "Critical editions in preparation"),
     "textbooks": ("مقررات مدرسية", "School textbooks"),
     "read": ("قراءة النص الكامل", "Read the full text"),
-    "about": ("تعريف بالكتاب", "About the book"),
+    "aboutbook": ("تعريف بالكتاب", "Read about this book"),
     "filter": ("تصفية حسب المجال", "Filter by area"),
     "all": ("الكل", "All"),
-    "posts": ("المسار المهني", "Appointments"),
-    "courses": ("المقررات المدرسة", "Courses taught"),
-    "visiting": ("أستاذ زائر", "Visiting teaching"),
+    "posts": ("المسار المهني", "Career"),
+    "courses": ("المقررات التي درّسها", "Courses taught"),
+    "visiting": ("أستاذ زائر", "Visiting positions"),
     "curriculum": ("تطوير البرامج والمناهج", "Curriculum development"),
     "supervision": ("الإشراف العلمي", "Supervision"),
     "talklist": ("محاضرات ومؤتمرات مختارة", "Selected talks and conferences"),
@@ -53,11 +53,11 @@ UI = {
         "Books, refereed papers and critical editions, from 2002 to 2022.",
     ),
     "teachlead": (
-        "ثلاثون سنة من التعليم، من المدرسة الابتدائية إلى سلك الدكتوراه.",
-        "Thirty years of teaching, from primary school to doctoral level.",
+        "أكثر من ثلاثين سنة في التعليم، من المدرسة الابتدائية إلى سلك الدكتوراه.",
+        "More than thirty years of teaching, from primary school to doctoral level.",
     ),
     "talkslead": (
-        "محاضرات في جامعات ومراكز علمية بالعالم العربي وأوروبا وأمريكا الشمالية، وتحكيم لمجلات وهيئات علمية.",
+        "محاضرات في جامعات ومراكز علمية بالعالم العربي وأوربا وأمريكا الشمالية، وتحكيم لمجلات وهيئات علمية.",
         "Lectures at universities and centres in the Arab world, Europe and North America, and review work for journals and institutions.",
     ),
 }
@@ -93,7 +93,7 @@ class Site:
             y = f'<span class="year">{year}</span>' if dated else ""
             label = self.t(c.AREAS[area][0])
             url = c.LINKS.get(title[0]) or c.ABOUT_LINKS.get(title[0])
-            text = self.ui("read" if title[0] in c.LINKS else "about")
+            text = self.ui("read" if title[0] in c.LINKS else "aboutbook")
             read = (
                 f'<a class="read" href="{escape(url)}" aria-label="{text}: {escape(self.t(title))}">{text}</a>'
                 if url else ""

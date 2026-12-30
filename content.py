@@ -14,12 +14,12 @@ ORCID = "0000-0002-6983-2396"
 
 NAME = ("عبد العظيم صغيري", "Abdelaadim Srhayri")
 ROLE = (
-    "أستاذ العقيدة والفكر الإسلامي بجامعة قطر",
-    "Professor of Islamic Creed and Thought, Qatar University",
+    "أستاذ مشارك في العقيدة والفكر الإسلامي بجامعة قطر",
+    "Associate Professor of Islamic Creed and Thought, Qatar University",
 )
 LEDE = (
     "تدور أبحاثه حول التأصيل القرآني للعقيدة، وتجديد درس علم الكلام، وعلم الجمال في القرآن الكريم، وتحقيق التراث العقدي المغربي.",
-    "His research covers the Qur’anic grounding of creed, the renewal of kalām teaching, aesthetics in the Qur’an, and the editing of Moroccan theological manuscripts.",
+    "His research covers the Qur’anic grounding of creed, the renewal of teaching in kalām (Islamic theology), aesthetics in the Qur’an, and the editing of Moroccan theological manuscripts.",
 )
 STUDIO_ALT = (
     "عبد العظيم صغيري بالجلباب المغربي يتحدث، وإلى جانبه مخطوط مفتوح",
@@ -30,15 +30,15 @@ PORTRAIT_ALT = ("صورة شخصية لعبد العظيم صغيري", "Portrai
 BIO = [
     (
         "ولد عبد العظيم صغيري بإقليم الراشدية بالمغرب، وحفظ القرآن الكريم برواية ورش عن نافع على يد والده الحاج محمد بن العربي صغيري، من علماء القرويين، وعلى يد عدد من الفقهاء.",
-        "Abdelaadim Srhayri was born in the province of Errachidia, Morocco. He memorised the Qur’an in the transmission of Warsh from Nāfiʿ with his father, al-Ḥājj Muḥammad ibn al-ʿArabī Srhayri, a scholar of al-Qarawiyyin, and with several other teachers.",
+        "Abdelaadim Srhayri was born in the province of Errachidia, Morocco. He memorised the Qur’an in the transmission of Warsh from Nāfiʿ under his father, al-Ḥājj Muḥammad ibn al-ʿArabī Srhayri, a scholar of al-Qarawiyyin, and several other teachers.",
     ),
     (
         "بدأ مساره معلما بالتعليم الابتدائي سنة 1990، ثم عمل مشرفا ومفتشا تربويا، ثم أستاذا مكونا بالمركز الجهوي لمهن التربية ببني ملال. والتحق سنة 2010 بمؤسسة دار الحديث الحسنية بالرباط، ثم سنة 2018 بكلية الشريعة والدراسات الإسلامية بجامعة قطر.",
-        "He began as a primary school teacher in 1990, became an educational supervisor and inspector, and then trained teachers at the regional centre in Beni Mellal. In 2010 he joined Dar El Hadith El Hassania in Rabat, and in 2018 the College of Sharia and Islamic Studies at Qatar University.",
+        "He began as a primary school teacher in 1990, became an educational supervisor and inspector, and then trained teachers at the Regional Centre for Education Professions in Beni Mellal. In 2010 he joined Dar El Hadith El Hassania in Rabat, and in 2018 the College of Sharia and Islamic Studies at Qatar University.",
     ),
     (
-        "يحمل شهادتي دكتوراه: الأولى في العلوم الإسلامية بتحقيق مخطوط لأبي سالم العياشي في مسألة التكفير، والثانية في العلوم الإنسانية في جمالية التأثير القرآني. ومن هذين المدخلين، تحقيق التراث والنظر الجمالي، تتفرع كثير من أعماله.",
-        "He holds two doctorates: one in Islamic sciences, for a critical edition of a manuscript by Abū Sālim al-ʿAyyāshī on the question of takfīr, and one in the humanities, on the aesthetics of the Qur’an’s effect on its listeners. Much of his work grows from these two starting points.",
+        "يحمل شهادتي دكتوراه: الأولى في العلوم الإسلامية بتحقيق مخطوط لأبي سالم العياشي في مسألة التكفير، والثانية في العلوم الإنسانية في جمالية التأثير القرآني. ومن هذين المدخلين، تحقيق التراث والنظر الجمالي، يتفرع كثير من أعماله.",
+        "He holds two doctorates: one in Islamic sciences, for a critical edition of a manuscript by Abū Sālim al-ʿAyyāshī on the question of takfīr (declaring a Muslim an unbeliever), and one in the humanities, on the aesthetics of the Qur’an’s effect on its listeners. Much of his work grows from these two starting points.",
     ),
 ]
 
@@ -60,7 +60,7 @@ AREAS = {
         ),
     ),
     "beauty": (
-        ("علم الجمال في القرآن والسنة", "Aesthetics in Qur’an and Sunna"),
+        ("علم الجمال في القرآن والسنة", "Aesthetics in the Qur’an and Sunna"),
         (
             "الرؤية القرآنية للجمال، والتأثير الجمالي للنص القرآني، والتصوير الفني في الحديث النبوي.",
             "The Qur’anic view of beauty, the aesthetic effect of the Qur’anic text, and artistic imagery in the Prophetic hadith.",
@@ -85,18 +85,18 @@ BOOKS = [
     ("2018", "other",
      ("الدليل المرجعي لتدريس مقرر «إحياء التربية الإسلامية»", "Reference Guide to Teaching the “Iḥyāʾ al-Tarbiya al-Islāmiyya” Textbook"),
      ("دار المعارف، المغرب", "Dār al-Maʿārif, Morocco")),
-    ("2016", "heritage",
+    ("2015", "heritage",
      ("الحكم بالعدل والإنصاف الرافع للخلاف في ما وقع بين بعض فقهاء سجلماسة من الخلاف", "A Just and Fair Ruling on the Dispute among Some Jurists of Sijilmasa"),
      ("لأبي سالم العياشي. دراسة وتحقيق. منشورات وزارة الأوقاف والشؤون الإسلامية، المغرب", "By Abū Sālim al-ʿAyyāshī. Critical edition and study. Ministry of Endowments and Islamic Affairs, Morocco")),
     ("2015", "kalam",
      ("تجديد الدرس العقدي وتطويره مضمونا ومنهجا", "Renewing and Developing the Teaching of Creed: Content and Method"),
      ("ضمن احتفالية الذكرى الخمسينية لتأسيس دار الحديث الحسنية", "Published for the fiftieth anniversary of Dar El Hadith El Hassania")),
     ("2015", "other",
-     ("مؤسسة دار الحديث الحسنية: الرؤية والمسار والرسالة", "Dar El Hadith El Hassania: Vision, Path and Mission"),
+     ("مؤسسة دار الحديث الحسنية: الرؤية والرسالة والمسار", "Dar El Hadith El Hassania: Vision, Mission and Path"),
      ("إشراف وتنسيق", "Editor")),
     ("2015", "other",
      ("مؤسسة المسجد بين التأميم والتحرير", "The Mosque as an Institution: Between Nationalisation and Liberation"),
-     ("إشراف وتنسيق. كتاب منار الهدى، رقم 3", "Editor. Manār al-Hudā Books, no. 3")),
+     ("محرر مشارك. كتاب منار الهدى، رقم 3", "Associate editor. Manār al-Hudā Books, no. 3")),
     ("2014", "other",
      ("الدولة المدنية وإشكال الهوية", "The Civil State and the Question of Identity"),
      ("بالاشتراك. كتاب منار الهدى، رقم 2", "Co-author. Manār al-Hudā Books, no. 2")),
@@ -117,7 +117,7 @@ BOOKS = [
 PAPERS = [
     ("2022", "other",
      ("التنمر العرقي بين ضوابط الشريعة الإسلامية ومبادئ التربية الحديثة", "Ethnic Bullying between Islamic Law Controls and the Principles of Modern Education"),
-     ("بالاشتراك مع عبد العظيم صبري عبد العظيم. نشر بالإنجليزية في Journal of Positive School Psychology، المجلد 6، العدد 6", "With Abdelazeem Sabry Abdelazeem. Journal of Positive School Psychology, vol. 6, no. 6, pp. 5282–5291")),
+     ("بالاشتراك مع عبد العظيم صبري عبد العظيم. نشر بالإنجليزية في Journal of Positive School Psychology، المجلد 6، العدد 6، ص 5282–5291", "With Abdelazeem Sabry Abdelazeem. Journal of Positive School Psychology, vol. 6, no. 6, pp. 5282–5291")),
     ("2020", "kalam",
      ("الدرس العقدي بمؤسسة دار الحديث الحسنية: مداخل تطويره وآليات تجديده", "Teaching Creed at Dar El Hadith El Hassania: Ways to Develop and Renew It"),
      ("مركز البحث في العلوم الإسلامية والحضارة، الأغواط، الجزائر", "Research Centre in Islamic Sciences and Civilisation, Laghouat, Algeria")),
@@ -137,7 +137,7 @@ PAPERS = [
      ("علم الكلام وعلم الدلالة: سبل التجسير وآليات الاستمداد", "Kalām and Semantics: Building Bridges and Drawing on Both"),
      ("شعبة الدراسات الإسلامية، كلية الآداب ظهر المهراز، فاس", "Department of Islamic Studies, Faculty of Letters Dhar El Mahraz, Fez")),
     ("2016", "root",
-     ("المقاصد العقدية في القرآن الكريم: قراءة في النسق المنهجي والمعرفي، تعقيب ونقد", "The Aims of Creed in the Qur’an: A Critical Response on Method and Knowledge"),
+     ("المقاصد العقدية في القرآن الكريم: قراءة في النسق المنهجي والمعرفي، تعقيب ونقد", "The Aims of Creed in the Qur’an: A Reading of Its Method and Theory of Knowledge, with a Critical Response"),
      ("مركز دراسات مقاصد الشريعة الإسلامية، مؤسسة الفرقان، لندن", "Centre for the Study of the Philosophy of Islamic Law, Al-Furqān Foundation, London")),
     ("2015", "beauty",
      ("خصائص الجمال: رؤية إسلامية", "The Characteristics of Beauty: An Islamic View"),
@@ -149,13 +149,13 @@ PAPERS = [
      ("التأسيس الإسلامي لعلم الأديان: التأصيل القرآني للعقيدة", "Islamic Foundations for the Study of Religions: Grounding Creed in the Qur’an"),
      ("جمعية البحوث والدراسات في الفكر الإسلامي ومقارنة الأديان، جامعة محمد الخامس، الرباط", "Association for Research in Islamic Thought and Comparative Religion, Mohammed V University, Rabat")),
     ("2015", "heritage",
-     ("تعظيم قدر النبوة عند علماء سبتة، ودوره في تحقيق الأمن العقدي للأمة", "Reverence for Prophethood among the Scholars of Ceuta and Its Role in Securing Creed"),
+     ("تعظيم قدر النبوة عند علماء سبتة، ودوره في تحقيق الأمن العقدي للأمة", "Reverence for Prophethood among the Scholars of Ceuta and Its Role in Safeguarding the Community’s Creed"),
      ("مؤسسة لسان الدين ابن الخطيب، فاس", "Lisān al-Dīn Ibn al-Khaṭīb Foundation, Fez")),
     ("2014", "heritage",
-     ("ظاهرة التكفير في مغرب القرن الحادي عشر الهجري: قراءة في موقف أبي سالم العياشي من الغلو والتطرف", "Takfīr in Eleventh-Century AH Morocco: Abū Sālim al-ʿAyyāshī on Excess and Extremism"),
+     ("ظاهرة التكفير في مغرب القرن الحادي عشر الهجري: قراءة في موقف أبي سالم العياشي من الغلو والتطرف", "Takfīr in Morocco in the Eleventh Century AH: Abū Sālim al-ʿAyyāshī on Excess and Extremism"),
      ("مجلة رواق المذهب المالكي، فاس", "Riwāq al-Madhhab al-Mālikī, Fez")),
     ("2014", "kalam",
-     ("النص العقدي من إهمال التأويل إلى إعماله", "The Theological Text: From Neglecting Interpretation to Using It"),
+     ("النص العقدي من إهمال التأويل إلى إعماله", "The Theological Text: From Neglecting Interpretation to Applying It"),
      ("الكلية متعددة الاختصاصات، الناظور", "Multidisciplinary Faculty, Nador")),
     ("2014", "root",
      ("نحو منهج مقترح لاستخلاص الدروس العقدية من القرآن الكريم", "Towards a Method for Drawing Lessons of Creed from the Qur’an"),
@@ -170,13 +170,13 @@ PAPERS = [
      ("«الحرية أو الطوفان»: قراءة في كتاب حاكم المطيري", "“Freedom or the Flood”: A Reading of Hakim al-Mutairi’s Book"),
      ("كتاب منار الهدى، رقم 1", "Manār al-Hudā Books, no. 1")),
     ("2010", "heritage",
-     ("ظاهرة التكفير وخصوصية الإصلاح العقدي في الغرب الإسلامي", "Takfīr and the Distinctive Reform of Creed in the Islamic West"),
+     ("ظاهرة التكفير وخصوصية الإصلاح العقدي في الغرب الإسلامي", "Takfīr and the Distinctive Character of Creedal Reform in the Islamic West"),
      ("مختبر مقاصد الوحي، كلية الآداب، بني ملال، والمعهد العالمي للفكر الإسلامي", "Maqāṣid al-Waḥy Laboratory, Faculty of Letters, Beni Mellal, and the International Institute of Islamic Thought")),
     ("2010", "beauty",
      ("جمالية التصوير الفني في الحديث النبوي الشريف: أرضية منهجية لدراسة الحديث النبوي جماليا", "The Aesthetics of Artistic Imagery in the Prophetic Hadith: A Methodological Basis"),
      ("مجموعة البحث في السنة والمعرفة، كلية الآداب والعلوم الإنسانية، بني ملال", "Research Group on Sunna and Knowledge, Faculty of Letters, Beni Mellal")),
     ("2008", "other",
-     ("الشرط الجزائي في المعاملات البديلة وحكمه الشرعي", "Penalty Clauses in Alternative Finance and Their Ruling in Sharia"),
+     ("الشرط الجزائي في المعاملات البديلة وحكمه الشرعي", "Penalty Clauses in Alternative Finance and the Sharia Ruling on Them"),
      ("مجلة منار الهدى، العدد 12", "Manār al-Hudā, no. 12")),
     ("2008", "other",
      ("التمويلات البنكية الجديدة بالمغرب: رؤية شرعية", "New Forms of Bank Finance in Morocco: A Sharia View"),
@@ -246,7 +246,7 @@ FORTHCOMING = [
 
 EDITIONS = [
     ("", "heritage",
-     ("العقد الفريد في صحة إيمان ذوي التقليد", "On the Validity of the Faith of Those Who Follow by Imitation"),
+     ("العقد الفريد في صحة إيمان ذوي التقليد", "The Peerless Necklace: On the Validity of the Faith of Those Who Follow by Imitation"),
      ("لأبي الإخلاص محمد حسن البختي الخلوتي", "By Abū al-Ikhlāṣ Muḥammad Ḥasan al-Bakhtī al-Khalwatī")),
     ("", "heritage",
      ("شرح عقيدة أم البراهين", "Commentary on the Creed Umm al-Barāhīn"),
@@ -255,7 +255,7 @@ EDITIONS = [
      ("المنهج اللاحب في الصحبة والصاحب", "The Clear Path on Companionship and the Companion"),
      ("للشيخ علي المرصفي", "By Shaykh ʿAlī al-Marṣafī")),
     ("", "heritage",
-     ("نصرة الغفير في الرد على أبي الحسن الصغير", "A Defence in Reply to Abū al-Ḥasan al-Ṣaghīr"),
+     ("نصرة الفقير في الرد على أبي الحسن الصغير", "In Defence of the Faqīr: A Reply to Abū al-Ḥasan al-Ṣaghīr"),
      ("لمحمد بن يوسف السنوسي الحسني", "By Muḥammad ibn Yūsuf al-Sanūsī al-Ḥasanī")),
     ("", "heritage",
      ("رسائل في التزكية والسلوك", "Epistles on Purification and Spiritual Conduct"),
@@ -270,7 +270,7 @@ EDITIONS = [
 
 TEXTBOOKS = (
     "شارك في تأليف ثلاثة مقررات اعتمدتها وزارة التربية الوطنية بالمغرب سنتي 2016 و2017: «فضاء التربية الإسلامية»، و«إحياء التربية الإسلامية»، و«واحة التربية الإسلامية».",
-    "He is an author of three Islamic education textbooks approved by Morocco’s Ministry of National Education in 2016 and 2017: Faḍāʾ, Iḥyāʾ and Wāḥat al-Tarbiya al-Islāmiyya.",
+    "He co-authored three Islamic education textbooks approved by Morocco’s Ministry of National Education in 2016 and 2017: Faḍāʾ al-Tarbiya al-Islāmiyya, Iḥyāʾ al-Tarbiya al-Islāmiyya and Wāḥat al-Tarbiya al-Islāmiyya.",
 )
 
 # Titles shown on the home page (matched by the Arabic title in BOOKS)
@@ -279,7 +279,7 @@ FEATURED = [
      ("كتاب يعرض رؤية قرآنية لأسس علم الجمال، صدر في سلسلة كتاب الأمة.",
       "A book setting out Qur’anic foundations for aesthetics, published in the Kitāb al-Umma series.")),
     ("الحكم بالعدل والإنصاف الرافع للخلاف في ما وقع بين بعض فقهاء سجلماسة من الخلاف",
-     ("تحقيق كتاب العياشي في الخلاف حول تكفير من أقر بوحدانية الله وجهل بعض ما له من الأوصاف. وهو أصل أطروحته للدكتوراه.",
+     ("تحقيق كتاب العياشي في الخلاف حول تكفير من أقر بوحدانية الله وجهل بعض ما له من الأوصاف. وأصل هذا التحقيق أطروحته للدكتوراه.",
       "His edition of al-ʿAyyāshī’s work on whether one who affirms God’s oneness but is ignorant of some of His attributes may be declared an unbeliever. It began as his doctoral thesis.")),
     ("تجديد الدرس العقدي وتطويره مضمونا ومنهجا",
      ("تصور لتطوير تدريس العقيدة بكليات الشريعة والدراسات الإسلامية.",
@@ -291,9 +291,9 @@ DEGREES = [
     ("2015", ("التأهيل الجامعي في العقيدة والفكر الإسلامي", "University habilitation in Islamic creed and thought"),
      ("دار الحديث الحسنية، جامعة القرويين، الرباط", "Dar El Hadith El Hassania, al-Qarawiyyin University, Rabat")),
     ("2010", ("دكتوراه في العلوم الإسلامية", "Doctorate in Islamic sciences"),
-     ("دار الحديث الحسنية. مشرف جدا مع التوصية بالطبع", "Dar El Hadith El Hassania. Mention très honorable, recommended for publication")),
+     ("دار الحديث الحسنية. مشرف جدا مع التوصية بالطبع", "Dar El Hadith El Hassania. Awarded with high distinction (mention très honorable) and recommended for publication")),
     ("", ("دكتوراه في العلوم الإنسانية", "Doctorate in the humanities"),
-     ("جامعة القاضي عياض، مراكش. مشرف جدا مع تنويه خاص من لجنة المناقشة", "Cadi Ayyad University, Marrakesh. Mention très honorable, with special commendation from the jury")),
+     ("جامعة القاضي عياض، مراكش. مشرف جدا مع تنويه خاص من لجنة المناقشة", "Cadi Ayyad University, Marrakesh. Awarded with high distinction (mention très honorable) and special commendation from the jury")),
     ("", ("دبلوم الدراسات الإسلامية العليا في علوم القرآن والحديث", "Diploma of higher Islamic studies in Qur’an and hadith"),
      ("دار الحديث الحسنية، الرباط", "Dar El Hadith El Hassania, Rabat")),
     ("1997", ("دبلوم الدراسات العليا المعمقة في فقه المعاملات المالية", "Postgraduate diploma in the fiqh of financial transactions"),
@@ -305,10 +305,10 @@ DEGREES = [
 ]
 
 IJAZAS = [
-    ("إجازة في قراءة الإمام نافع من المقرئ الدكتور عبد العلي المسؤول", "In the reading of Imam Nāfiʿ, from Dr Abdelali al-Masʾūl"),
-    ("إجازتان، مشرقية ومغربية، في قراءة الإمام نافع من أبي زكرياء محمد صغيري", "Two in the reading of Nāfiʿ, Eastern and Maghribi, from Abū Zakariyyāʾ Muḥammad Srhayri"),
-    ("إجازة عامة في رواية كتب السنة من المحدث عبد الله التليدي", "A general licence to transmit the books of Sunna, from the hadith scholar ʿAbd Allāh al-Talīdī"),
-    ("إجازة بأسانيد متعددة في الموطأ ومذهب الإمام مالك من أبي زكرياء محمد صغيري", "In the Muwaṭṭaʾ and the school of Imam Mālik, from Abū Zakariyyāʾ Muḥammad Srhayri"),
+    ("إجازة في قراءة الإمام نافع من المقرئ الدكتور عبد العلي المسؤول", "Licence in the reading of Imam Nāfiʿ, from Dr Abdelali al-Masʾūl"),
+    ("إجازتان، مشرقية ومغربية، في قراءة الإمام نافع من أبي زكرياء محمد صغيري", "Two licences in the reading of Imam Nāfiʿ, Eastern and Maghribi, from Abū Zakariyyāʾ Muḥammad Srhayri"),
+    ("إجازة عامة في رواية كتب السنة من المحدث عبد الله التليدي", "General licence to transmit the books of the Sunna, from the hadith scholar ʿAbd Allāh al-Talīdī"),
+    ("إجازة بأسانيد متعددة في الموطأ ومذهب الإمام مالك من أبي زكرياء محمد صغيري", "Licence, with several chains of transmission, in the Muwaṭṭaʾ and the school of Imam Mālik, from Abū Zakariyyāʾ Muḥammad Srhayri"),
 ]
 
 LANGUAGES = (
@@ -318,10 +318,10 @@ LANGUAGES = (
 
 # ---------------------------------------------------------------- teaching
 POSTS = [
-    (("منذ 2018", "Since 2018"), ("أستاذ العقيدة والفكر الإسلامي", "Professor of Islamic Creed and Thought"),
+    (("منذ 2018", "Since 2018"), ("أستاذ مشارك في العقيدة والفكر الإسلامي", "Associate Professor of Islamic Creed and Thought"),
      ("قسم العقيدة والدعوة، كلية الشريعة والدراسات الإسلامية، جامعة قطر. تولى رئاسة اللجنة العلمية بالقسم وتنسيق مقرر الأخلاق.",
       "Department of Creed and Daʿwa, College of Sharia and Islamic Studies, Qatar University. Has chaired the department’s scientific committee and coordinated the Ethics course.")),
-    (("منذ 2015", "From 2015"), ("أستاذ التعليم العالي مشارك", "Associate Professor"),
+    (("2015–2018", "2015–2018"), ("أستاذ التعليم العالي مشارك", "Associate Professor"),
      ("دار الحديث الحسنية، جامعة القرويين، الرباط", "Dar El Hadith El Hassania, al-Qarawiyyin University, Rabat")),
     (("2010–2015", "2010–2015"), ("أستاذ التعليم العالي مساعد", "Assistant Professor"),
      ("دار الحديث الحسنية، جامعة القرويين، الرباط", "Dar El Hadith El Hassania, al-Qarawiyyin University, Rabat")),
@@ -347,25 +347,25 @@ COURSES = [
 
 VISITING = [
     (("منذ 2014", "Since 2014"), ("المعهد الأوربي للعلوم الإسلامية", "European Institute of Islamic Sciences"),
-     ("أصول الدين والفقه الإسلامي. بروكسيل، وفروعه بفرنسا وألمانيا وهولندا وإيطاليا", "Foundations of religion and Islamic fiqh. Brussels, with branches in France, Germany, the Netherlands and Italy")),
+     ("أصول الدين والفقه الإسلامي. بروكسيل، وفروعه بفرنسا وألمانيا وهولندا وإيطاليا", "Foundations of religion and fiqh. Brussels, with branches in France, Germany, the Netherlands and Italy")),
     (("2017–2018", "2017–2018"), ("كلية الآداب والعلوم الإنسانية، المحمدية", "Faculty of Letters and Human Sciences, Mohammedia"),
      ("مناهج الاستدلال في العقيدة، لطلبة الماجستير", "Methods of argument in creed, for master’s students")),
-    (("2016–2017", "2016–2017"), ("معهد تكوين المرشدين والمرشدات والأئمة، الرباط", "Institute for the training of imams and religious guides, Rabat"),
+    (("2016–2017", "2016–2017"), ("معهد تكوين المرشدين والمرشدات والأئمة، الرباط", "Institute for the Training of Imams and Religious Guides, Rabat"),
      ("العقيدة وأصول الدين، لأفواج من المغرب وفرنسا وتونس ونيجيريا وتشاد ومالي", "Creed and foundations of religion, for cohorts from Morocco, France, Tunisia, Nigeria, Chad and Mali")),
     (("2016–2017", "2016–2017"), ("معهد القراءات والدراسات القرآنية، الرباط", "Institute of Qur’anic Readings and Studies, Rabat"),
      ("الفرق والمذاهب العقدية في الإسلام", "Schools and sects of creed in Islam")),
     (("2015–2017", "2015–2017"), ("مركز تكوين المفتشين، الرباط", "Inspector Training Centre, Rabat"),
      ("التأصيل القرآني للعقيدة فهما وتنزيلا", "Grounding creed in the Qur’an, in understanding and practice")),
-    (("2015 و2017", "2015, 2017"), ("المركز الإسلامي بشمال كنتاكي، الولايات المتحدة", "Islamic centre of Northern Kentucky, United States"),
+    (("2015 و2017", "2015, 2017"), ("المركز الإسلامي بشمال كنتاكي، الولايات المتحدة", "Islamic Centre of Northern Kentucky, United States"),
      ("فلورنس، كنتاكي", "Florence, Kentucky")),
-    (("2013", "2013"), ("المركز الثقافي لجمعية «إحسان»، كندا", "Ihsan association cultural centre, Canada"), ("مونتريال", "Montreal")),
+    (("2013", "2013"), ("المركز الثقافي لجمعية «إحسان»، كندا", "Cultural Centre of the Ihsan Association, Canada"), ("مونتريال", "Montreal")),
 ]
 
 CURRICULUM = [
     (("جامعة قطر", "Qatar University"),
-     ("توصيف جديد لمقرر «مبادئ الفلسفة الإسلامية»، وتطوير مقرري «الأخلاق» و«الإيمان وظاهرة التكفير».", "A new description for Principles of Islamic Philosophy, and development of the Ethics and Faith and Takfīr courses.")),
+     ("توصيف جديد لمقرر «مبادئ الفلسفة الإسلامية»، وتطوير مقرري «الأخلاق» و«الإيمان وظاهرة التكفير».", "A new course description for “Principles of Islamic Philosophy”, and development of the courses “Ethics” and “Faith and the Phenomenon of Takfīr”.")),
     (("دار الحديث الحسنية", "Dar El Hadith El Hassania"),
-     ("منهاج مقرر «العقيدة والفكر الإسلامي» بسلك الباكالريوس (2012)، ومقرر «الأحكام العقدية ومآلاتها» بالماجستير (2017)، وتنسيق اتفاقية إيراسموس بلوس مع الجامعة الإسلامية بروتردام.", "The bachelor’s syllabus in creed and Islamic thought (2012), a master’s course on rulings of creed and their consequences (2017), and coordination of the Erasmus+ agreement with the Islamic University of Rotterdam.")),
+     ("منهاج مقرر «العقيدة والفكر الإسلامي» بسلك البكالوريوس (2012)، ومقرر «الأحكام العقدية ومآلاتها» بالماجستير (2017)، وتنسيق اتفاقية إيراسموس بلوس مع الجامعة الإسلامية بروتردام.", "The bachelor’s syllabus in creed and Islamic thought (2012), a master’s course on rulings of creed and their consequences (2017), and coordination of the Erasmus+ agreement with the Islamic University of Rotterdam.")),
     (("وزارة التربية الوطنية بالمغرب", "Ministry of National Education, Morocco"),
      ("عضو اللجنة المركزية لمراجعة منهاج التربية الإسلامية ومقررها (2016).", "Member of the central committee that reviewed the Islamic education curriculum (2016).")),
     (("الجامعة الإسلامية الدولية للعلوم بإسبانيا", "International Islamic University of Sciences, Spain"),
@@ -373,7 +373,7 @@ CURRICULUM = [
 ]
 
 SUPERVISION = (
-    "أشرف على رسائل الدكتوراه والماجستير والباكالريوس وناقشها بدار الحديث الحسنية، وكلية الآداب بالرباط، وجامعة سيدي محمد بن عبد الله بفاس، وجامعة القاضي عياض بمراكش، وكلية الشريعة ببيروت، والجامعة الإسلامية الدولية للعلوم بإسبانيا.",
+    "أشرف على رسائل الدكتوراه والماجستير والبكالوريوس وناقشها بدار الحديث الحسنية، وكلية الآداب بالرباط، وجامعة سيدي محمد بن عبد الله بفاس، وجامعة القاضي عياض بمراكش، وكلية الشريعة ببيروت، والجامعة الإسلامية الدولية للعلوم بإسبانيا.",
     "He has supervised and examined doctoral, master’s and bachelor’s theses at Dar El Hadith El Hassania, the Faculty of Letters in Rabat, Sidi Mohamed Ben Abdellah University in Fez, Cadi Ayyad University in Marrakesh, the Faculty of Sharia in Beirut, and the International Islamic University of Sciences in Spain.",
 )
 
@@ -400,20 +400,20 @@ TALKS = [
     ("2015", ("التأصيل القرآني للعقيدة: دراسة في المنطلقات والمقاصد والمفاهيم", "Grounding Creed in the Qur’an: Premises, Aims and Concepts"),
      ("ندوة «النص الشرعي: أسس الفهم وآليات التنزيل»، كلية الآداب، فاس", "Symposium on understanding and applying the religious text, Faculty of Letters, Fez")),
     ("2015", ("تعظيم قدر النبوة عند علماء سبتة", "Reverence for Prophethood among the Scholars of Ceuta"),
-     ("ندوة «المدرسة الصوفية السبتية»، شفشاون", "Symposium on the Sufi school of Ceuta, Chefchaouen")),
-    ("2014", ("ظاهرة التكفير في مغرب القرن الحادي عشر الهجري", "Takfīr in Eleventh-Century AH Morocco"),
+     ("ندوة «المدرسة الصوفية السبتية»، شفشاون", "Symposium on the Sufi school of Ceuta, held in Chefchaouen")),
+    ("2014", ("ظاهرة التكفير في مغرب القرن الحادي عشر الهجري", "Takfīr in Morocco in the Eleventh Century AH"),
      ("الندوة الدولية الأولى حول الزاوية العياشية وخزانتها التراثية، المغرب", "First international symposium on the ʿAyyāshiyya Zawiya and its library, Morocco")),
-    ("2014", ("النص العقدي من إهمال التأويل إلى إعماله", "The Theological Text: From Neglecting Interpretation to Using It"),
+    ("2014", ("النص العقدي من إهمال التأويل إلى إعماله", "The Theological Text: From Neglecting Interpretation to Applying It"),
      ("ندوة «التأويل في التراث الإسلامي بين القدماء والمحدثين»، الناظور", "Symposium on interpretation in the Islamic heritage, Nador")),
     ("2014", ("نحو منهج مقترح لاستخلاص الدروس العقدية من القرآن الكريم", "Towards a Method for Drawing Lessons of Creed from the Qur’an"),
      ("ندوة «الاجتهاد والتجديد: إشكال التأصيل والتنزيل»، فاس", "Symposium on ijtihād and renewal, Fez")),
     ("2013", ("مقاصد الشريعة الإسلامية: أداة للفهم ودليل للاستبصار", "The Aims of Sharia: A Tool for Understanding and a Guide to Insight"),
      ("المحاضرة الختامية للمؤتمر السنوي للجامعة الإسلامية بروتردام، هولندا", "Closing lecture, annual conference of the Islamic University of Rotterdam, the Netherlands")),
-    ("2013", ("فتاوى العقيدة ودورها في تحقيق الأمن العقدي للأمة", "Fatwas on Creed and Their Role in Securing Belief"),
+    ("2013", ("فتاوى العقيدة ودورها في تحقيق الأمن العقدي للأمة", "Fatwas on Creed and Their Role in Safeguarding the Community’s Creed"),
      ("المؤتمر الدولي «الفتوى واستشراف المستقبل»، جامعة القصيم، السعودية", "International conference on fatwa and the future, Qassim University, Saudi Arabia")),
     ("2013", ("العقيدة الإسلامية بالغرب: سبل التفعيل وآليات التنزيل", "Islamic Creed in the West: Putting It into Practice"),
      ("دوسلدورف، ألمانيا", "Düsseldorf, Germany")),
-    ("2013", ("التطرف وخلفياته العقدية: قراءة في الأسباب وسبل التجاوز", "Extremism and Its Doctrinal Background: Causes and Ways Beyond"),
+    ("2013", ("التطرف وخلفياته العقدية: قراءة في الأسباب وسبل التجاوز", "Extremism and Its Doctrinal Background: Causes and Ways to Overcome It"),
      ("بروكسيل، بلجيكا", "Brussels, Belgium")),
     ("2010", ("جمالية التصوير الفني في الحديث النبوي الشريف", "The Aesthetics of Artistic Imagery in the Prophetic Hadith"),
      ("كلية الآداب، بني ملال", "Faculty of Letters, Beni Mellal")),
@@ -422,8 +422,8 @@ TALKS = [
 ]
 
 WORKSHOPS = [
-    (("2017–2018", "2017–2018"), ("أصول الدين من خلال كتاب «النور المبين في قواعد عقائد الدين»", "Foundations of religion through al-Nūr al-Mubīn"),
-     ("تكوين عن بعد لطلبة المعهد الأوربي للعلوم الإسلامية", "Online course for students of the European Institute of Islamic Sciences")),
+    (("2017–2018", "2017–2018"), ("أصول الدين من خلال كتاب «النور المبين في قواعد عقائد الدين»", "Foundations of religion, taught through the book al-Nūr al-Mubīn"),
+     ("تكوين عن بُعد لطلبة المعهد الأوربي للعلوم الإسلامية", "Online course for students of the European Institute of Islamic Sciences")),
     (("2015", "2015"), ("الدورة التدريبية في تحقيق المخطوطات", "Training course in manuscript editing"),
      ("دار الحديث الحسنية بشراكة مع مؤسسة الفرقان، الرباط", "Dar El Hadith El Hassania with the Al-Furqān Foundation, Rabat")),
     (("2014", "2014"), ("المتون العقدية: العقيدة الطحاوية بشرح الغنيمي أنموذجا", "Classical creeds: al-Ṭaḥāwī’s creed with al-Ghunaymī’s commentary"),
@@ -479,11 +479,11 @@ VIDEO_SERIES = [
             ("VPnDXF0vUIo", "55:45", ("نوفمبر 2026", "November 2026"),
              ("شروط التزكية القرآنية (2)", "The Qur’anic Conditions of Tazkiya (2)"),
              ("تكامل ثلاثة شروط: التأسي بالنبي ﷺ، والصدق في طلب وجه الله، وكثرة الذكر، وما ينشأ من خلل إذا غاب أحدها.",
-              "How three conditions work together: following the Prophet, sincerity towards God and frequent remembrance, and what goes wrong when one is missing.")),
+              "How three conditions work together: following the Prophet, sincerity towards God, and frequent remembrance of Him; and what goes wrong when one is missing.")),
             ("HunYxGVJ8mI", "44:27", ("نوفمبر 2026", "November 2026"),
-             ("الذكر: زاد الطريق وميزانه", "Remembrance: Provision and Measure of the Path"),
+             ("الذكر: زاد الطريق وميزانه", "Remembrance of God: Provision and Measure for the Path"),
              ("الأوراد اليومية غذاء للقلب، وضابطان لفقه التزكية: الشريعة حاكمة، والتمييز بين التزكية السنية والبدعية.",
-              "Daily devotions as food for the heart, and two rules: the Sharia governs, and practice rooted in the Sunna is told apart from innovation.")),
+              "Daily devotions as food for the heart, and two rules for tazkiya: the Sharia governs it, and practice rooted in the Sunna must be distinguished from innovation.")),
             ("CWaEuZJv55w", "42:51", ("ديسمبر 2026", "December 2026"),
              ("الصحبة", "Companionship"),
              ("ضرورة الصحبة في طريق التزكية، وصفات العلماء الربانيين، وأثر الرفقة الصالحة في إحياء القلب.",
@@ -495,7 +495,7 @@ VIDEO_SERIES = [
             ("CNvB_xDsnLo", "38:53", ("ديسمبر 2026", "December 2026"),
              ("جناية الاقتباسات", "The Harm Done by Quotation"),
              ("كيف تجتزأ أقوال العلماء من سياقها لخدمة مواقف مسبقة، وموقف ابن تيمية من التصوف نموذجا.",
-              "How scholars’ words are cut from their context to serve fixed positions, with Ibn Taymiyya’s view of Sufism as the example.")),
+              "How scholars’ words are cut from their context to serve preconceived positions, with Ibn Taymiyya’s view of Sufism as the example.")),
         ],
     },
     {
