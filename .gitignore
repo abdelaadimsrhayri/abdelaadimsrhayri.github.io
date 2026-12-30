@@ -1,0 +1,5 @@
+# Local files that stay off GitHub
+*.pdf
+*.jpeg
+.claude/
+__pycache__/
