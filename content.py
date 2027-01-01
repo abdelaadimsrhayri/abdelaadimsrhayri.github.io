@@ -7,7 +7,7 @@ Every text is a pair: ("Arabic", "English").
 
 # The address of the site once it is online, for example "https://example.com".
 # It is used for search engines and link previews. Leave "" until it is known.
-SITE_URL = "https://abdelaadimsrhayri.github.io"
+SITE_URL = "https://srhayri.com"
 
 EMAIL = "absrhayri@qu.edu.qa"
 ORCID = "0000-0002-6983-2396"

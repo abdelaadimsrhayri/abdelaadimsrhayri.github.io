@@ -306,6 +306,8 @@ def main():
     (OUT / ".nojekyll").write_text("")
     if c.SITE_URL:
         base = c.SITE_URL.rstrip("/") + "/"
+        # GitHub Pages reads its custom domain from this file
+        (OUT / "CNAME").write_text(base.split("/")[2] + "\n", encoding="utf-8", newline="\n")
         urls = [base + p + ("" if n == "index" else f"{n}.html") for p in ("", "en/") for n in PAGES]
         (OUT / "sitemap.xml").write_text(
             '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'

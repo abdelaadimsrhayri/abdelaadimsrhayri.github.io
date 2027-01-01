@@ -11,5 +11,5 @@ A static site in Arabic (`docs/`) and English (`docs/en/`).
 
 To preview: `python -m http.server 8123 --directory docs`, then open http://localhost:8123
 
-Once the address is known, set `SITE_URL` in `content.py` and rebuild. This adds
-the sitemap, link previews and the Arabic/English language tags for search engines.
+The site's address is `SITE_URL` in `content.py`. It sets the sitemap, the link previews,
+the Arabic/English language tags and `docs/CNAME`, which tells GitHub Pages the domain.
